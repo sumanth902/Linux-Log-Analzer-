@@ -39,7 +39,21 @@ Linux-Log-Analyzer/
 │   └── report.txt
 └── README.md
 ```
+## Usage
 
+Generate your own authentication log:
+
+```bash
+journalctl | grep -E "Accepted password|Failed password|Invalid user|sudo" > logs/auth.log
+```
+
+Run the analyzer:
+
+```bash
+python3 analyzer.py
+```
+
+The generated report will be saved in `reports/report.txt`.
 ---
 
 ## 🚀 How to Run
